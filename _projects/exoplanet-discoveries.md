@@ -18,7 +18,9 @@ A planet outside our solar system is called an exoplanet. Some are found when th
 
 ## Compare the planets each method found
 
-Choose a discovery method above the chart, then hover or tap a dot to inspect a planet. The horizontal axis shows how many days the planet takes to orbit its star. The vertical axis shows its radius compared with Earth’s. Equal distances along either axis represent equal multiples, which makes room for worlds with very different sizes and orbit lengths.
+Choose a discovery method above the chart, then hover or tap a dot to inspect a planet. The horizontal axis shows how many days the planet takes to orbit its star. The vertical axis shows its radius compared with Earth’s. Both axes use a logarithmic scale. For example, the distance from 1 to 10 days is the same as the distance from 10 to 100 days. Each step multiplies the orbit time by ten. This lets us see short and long orbits on one chart.
+
+**Why is Disk Kinematics blank?** The archive lists one planet found with this method, but its orbital period is missing. Without that value the chart can’t place a dot on the horizontal axis. The planet still counts in the discovery totals below.
 
 <figure>
 <vegachart schema-url="https://rishadjhangiani.github.io/is445-exoplanets/assets/planets.json" style="width: 100%"></vegachart>
